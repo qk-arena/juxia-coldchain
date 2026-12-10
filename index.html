@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>聚虾冷链 · 水产冷链物流体系建设项目融资计划书</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0B1F3A;--gold:#C6A15B;--cream:#F7F5F0;--ink:#14273D;--gray:#6B7686;--grayblue:#7A8CA3;--line:#D8D2C4}
+html,body{height:100%;background:var(--navy);overflow:hidden;font-family:"Noto Sans CJK SC",sans-serif;color:var(--ink)}
+#viewport{position:fixed;inset:0;background:var(--navy)}
+#stage{position:absolute;width:1920px;height:1080px;left:50%;top:50%;transform-origin:center center;background:var(--navy);box-shadow:0 0 80px rgba(0,0,0,.5)}
+.slide{position:absolute;inset:0;background:var(--cream);padding:84px 110px 96px;opacity:0;pointer-events:none;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;overflow:hidden}
+.slide.active{opacity:1;pointer-events:auto;transform:translateY(0)}
+.slide.dark{background:var(--navy);color:var(--cream)}
+.kicker{font-size:19px;letter-spacing:.34em;color:var(--gold);font-weight:700;text-transform:uppercase}
+h1,h2{font-family:"Noto Serif CJK SC","Source Han Serif SC",serif;font-weight:700}
+h2{font-size:54px;line-height:1.25;margin-top:18px;color:var(--ink)}
+.dark h2{color:var(--cream)}
+.goldline{width:96px;height:5px;background:var(--gold);margin-top:28px}
+.pageno{position:absolute;right:110px;bottom:44px;font-size:19px;letter-spacing:.18em;color:var(--gray)}
+.dark .pageno{color:#A9B4C4}
+.foot{position:absolute;left:110px;bottom:44px;right:260px;font-size:17px;color:var(--gray);line-height:1.5}
+.dark .foot{color:#A9B4C4}
+.anim{opacity:0}
+.slide.active .anim{animation:fadeUp .7s ease both;animation-delay:calc(var(--d,0)*130ms)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+.photo{overflow:hidden;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.slide.active .photo img{animation:kenburns 14s ease both}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+.cap{font-size:17px;color:var(--gray);margin-top:12px;line-height:1.5}
+.dark .cap{color:#C4CBD6}
+.kpis{display:flex;gap:36px}
+.kpi{flex:1;border-top:4px solid var(--gold);padding-top:22px}
+.kpi .num{font-family:"Noto Serif CJK SC",serif;font-size:64px;color:var(--ink);line-height:1.05}
+.dark .kpi .num{color:var(--cream)}
+.kpi .num em{font-style:normal;color:var(--gold)}
+.kpi .lab{font-size:21px;color:var(--gray);margin-top:12px;line-height:1.55}
+.dark .kpi .lab{color:#C4CBD6}
+table{width:100%;border-collapse:collapse;font-size:21px;line-height:1.5}
+th{background:var(--navy);color:var(--cream);text-align:left;padding:16px 20px;font-weight:600}
+td{padding:15px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.hl td{background:#EFE7D6;font-weight:700}
+.card{background:#fff;border:1px solid var(--line);padding:34px 36px}
+.dark .card{background:#12294A;border-color:#2A4568;color:var(--cream)}
+.card h3{font-family:"Noto Serif CJK SC",serif;font-size:30px;margin-bottom:14px}
+.card p{font-size:21px;line-height:1.65;color:#33465E}
+.dark .card p{color:#C4CBD6}
+.lead{font-size:25px;line-height:1.7}
+.notebox{border-left:5px solid var(--gold);background:#EFE9DA;padding:26px 32px;font-size:22px;line-height:1.65}
+.dark .notebox{background:#12294A}
+/* SVG charts */
+svg text{font-family:"Noto Sans CJK SC",sans-serif}
+.barX,.barY{transform-box:fill-box}
+.barX{transform:scaleX(0);transform-origin:left center}
+.barY{transform:scaleY(0);transform-origin:center bottom}
+.slide.active .barX{animation:growX 1.2s ease forwards;animation-delay:calc(var(--d,0)*110ms)}
+.slide.active .barY{animation:growY 1.2s ease forwards;animation-delay:calc(var(--d,0)*110ms)}
+@keyframes growX{to{transform:scaleX(1)}}
+@keyframes growY{to{transform:scaleY(1)}}
+.linepath{stroke-dasharray:2000;stroke-dashoffset:2000}
+.slide.active .linepath{animation:draw 1.6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+/* nav */
+#dots{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:9px;z-index:50}
+#dots button{width:11px;height:11px;border-radius:50%;border:1px solid var(--gold);background:transparent;cursor:pointer;padding:0}
+#dots button.on{background:var(--gold)}
+#progress{position:fixed;left:0;bottom:0;height:4px;background:var(--gold);z-index:50;transition:width .5s}
+.hot{position:fixed;top:0;width:12vw;height:100%;z-index:40;cursor:pointer}
+#hotL{left:0}#hotR{right:0}
+/* still mode */
+html.still *{animation:none!important;transition:none!important}
+html.still .anim{opacity:1!important;transform:none!important}
+html.still .barX,html.still .barY{transform:none!important}
+html.still .linepath{stroke-dashoffset:0!important}
+html.still .photo img{transform:scale(1.04)!important}
+</style></head><body>
+<div id="viewport"><div id="stage">
+<!-- 01 COVER -->
+<section class="slide dark" style="padding:0">
+ <div class="photo" style="position:absolute;inset:0"><img src="assets/cover-field.jpg" alt=""></div>
+ <div style="position:absolute;inset:0;background:linear-gradient(100deg,rgba(11,31,58,.94) 30%,rgba(11,31,58,.62) 62%,rgba(11,31,58,.28))"></div>
+ <div style="position:relative;padding:96px 110px;height:100%">
+  <div class="kicker anim" style="--d:0">COVER</div>
+  <p class="anim" style="--d:1;font-size:24px;letter-spacing:.22em;margin-top:54px;color:#E8E2D2">聚虾网络科技（湖北）有限公司</p>
+  <h1 class="anim" style="--d:2;font-size:118px;line-height:1.22;margin-top:30px">水产冷链物流体系<br>建设项目融资计划书</h1>
+  <div class="goldline anim" style="--d:3"></div>
+  <p class="anim" style="--d:4;font-size:29px;margin-top:34px;color:#E8E2D2">8,600万元总投资　·　5,000万元股权融资　·　释放25%</p>
+  <div class="anim" style="--d:5;display:flex;gap:0;margin-top:74px;max-width:1180px">
+    <div style="flex:1;border-top:3px solid var(--gold);padding-top:22px"><div style="font-family:'Noto Serif CJK SC',serif;font-size:56px;color:var(--gold)"><span data-count="8600" data-dec="0">8,600</span>万</div><div style="font-size:20px;color:#C4CBD6;margin-top:8px">项目总投资</div></div>
+    <div style="flex:1;border-top:3px solid var(--gold);padding-top:22px"><div style="font-family:'Noto Serif CJK SC',serif;font-size:56px;color:var(--gold)"><span data-count="5000" data-dec="0">5,000</span>万</div><div style="font-size:20px;color:#C4CBD6;margin-top:8px">本轮股权融资</div></div>
+    <div style="flex:1;border-top:3px solid var(--gold);padding-top:22px"><div style="font-family:'Noto Serif CJK SC',serif;font-size:56px;color:var(--gold)"><span data-count="25" data-dec="0">25</span>%</div><div style="font-size:20px;color:#C4CBD6;margin-top:8px">投后释放股权</div></div>
+  </div>
+  <div class="anim" style="--d:6;position:absolute;left:110px;bottom:52px;font-size:19px;color:#C4CBD6">潜江—监利—黄梅—公安产区，稻虾共作基地实景　｜　2026年11月　·　湖北 潜江</div>
+ </div><div class="pageno">01 / 18</div>
+</section>
+
+<!-- 02 EXECUTIVE SUMMARY -->
+<section class="slide dark">
+ <div class="kicker anim" style="--d:0">EXECUTIVE SUMMARY</div>
+ <h2 class="anim" style="--d:1">一页看懂：8,600万元建冷链，5,000万元换25%</h2><div class="goldline anim" style="--d:2"></div>
+ <div class="kpis anim" style="--d:3;margin-top:52px">
+  <div class="kpi"><div class="num"><em><span data-count="8600" data-dec="0">8,600</span>万</em></div><div class="lab">项目总投资</div></div>
+  <div class="kpi"><div class="num"><em><span data-count="5000" data-dec="0">5,000</span>万</em></div><div class="lab">本轮股权融资，一次到位</div></div>
+  <div class="kpi"><div class="num"><em><span data-count="25" data-dec="0">25</span>%</em></div><div class="lab">投前1.5亿 / 投后2亿元</div></div>
+  <div class="kpi"><div class="num"><em><span data-count="17.0" data-dec="1">17.0</span>%</em></div><div class="lab">全投资税后IRR，回收期5年</div></div>
+ </div>
+ <div style="display:flex;gap:32px;margin-top:52px">
+  <div class="card anim" style="--d:4;flex:1"><h3>需求是真的</h3><p>300公里半径内7个主产县年产81.29万吨，项目达产吞吐4.2万吨，只占5.2%。监利一县18.24万吨，连续13年全国第一。</p></div>
+  <div class="card anim" style="--d:5;flex:1"><h3>底座是现成的</h3><p>5,400亩基地、1.85亿元营收、四条业务线已跑通；省农发、四地城投、银座、南城香的货流已经在路上，冷库投产即有货。</p></div>
+  <div class="card anim" style="--d:6;flex:1"><h3>回报是可算的</h3><p>2029年冷链服务收入6,600万元、净利2,140万元；2030年按12倍PE退出对应2.87倍、年化31%，下限有回购兜底。</p></div>
+ </div>
+ <p class="anim" style="--d:7;margin-top:44px;font-size:21px;color:#E8E2D2">资金用途｜潜江枢纽3,400万 · 三节点2,100万 · 车辆600万 · 平台500万 · 流动资金1,700万 · 预备费300万</p>
+ <p class="anim" style="--d:8;margin-top:16px;font-size:23px;font-family:'Noto Serif CJK SC',serif">一句话：这是一个现在就能开工、9个月见现金流、3年达产的资产型项目。</p>
+ <div class="foot">所有测算口径、假设与敏感性见后续页；价差与利用率不作收益承诺。</div><div class="pageno">02 / 18</div>
+</section>
+
+<!-- 03 MARKET -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">MARKET</div>
+ <h2 class="anim" style="--d:1">300公里内7县年产81万吨，达产只需5.2%</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:56px;margin-top:44px">
+  <div class="anim" style="--d:3;flex:1.55">
+   <svg viewBox="0 0 980 560" width="100%">
+    <text x="0" y="26" font-size="21" fill="#6B7686">7个主产县小龙虾产量（万吨）　■ 节点县　■ 辐射县</text>
+    <!-- rows: label x0-90, bar from 110, scale 38px per 万吨, max 693 -->
+    <g font-size="23" fill="#14273D">
+     <text x="0" y="86">监利</text><rect class="barX" style="--d:0" x="110" y="58" width="693" height="42" fill="#0B1F3A"/><text x="818" y="88" font-weight="700">18.24</text>
+     <text x="0" y="156">洪湖</text><rect class="barX" style="--d:1" x="110" y="128" width="627" height="42" fill="#7A8CA3"/><text x="752" y="158" font-weight="700">16.50</text>
+     <text x="0" y="226">潜江</text><rect class="barX" style="--d:2" x="110" y="198" width="597" height="42" fill="#0B1F3A"/><text x="722" y="228" font-weight="700">15.72</text>
+     <text x="0" y="296">南县</text><rect class="barX" style="--d:3" x="110" y="268" width="458" height="42" fill="#7A8CA3"/><text x="583" y="298" font-weight="700">12.05</text>
+     <text x="0" y="366">公安</text><rect class="barX" style="--d:4" x="110" y="338" width="351" height="42" fill="#0B1F3A"/><text x="476" y="368" font-weight="700">9.23</text>
+     <text x="0" y="436">黄梅</text><rect class="barX" style="--d:5" x="110" y="408" width="211" height="42" fill="#0B1F3A"/><text x="336" y="438" font-weight="700">5.55</text>
+     <text x="0" y="506">永修</text><rect class="barX" style="--d:6" x="110" y="478" width="152" height="42" fill="#7A8CA3"/><text x="277" y="508" font-weight="700">4.00</text>
+    </g>
+    <text x="110" y="552" font-size="24" fill="#C6A15B" font-weight="700">合计 81.29 万吨</text>
+   </svg>
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:34px">
+   <div class="kpi anim" style="--d:4"><div class="num"><span data-count="5.2" data-dec="1">5.2</span>%</div><div class="lab">达产吞吐4.2万吨<br>占区域产量比例</div></div>
+   <div class="kpi anim" style="--d:5"><div class="num"><span data-count="48.74" data-dec="2">48.74</span>万吨</div><div class="lab">四个节点县合计产量<br>占区域60%</div></div>
+   <div class="kpi anim" style="--d:6"><div class="num"><span data-count="1.08" data-dec="2">1.08</span>万元/吨</div><div class="lab">单位投资强度<br>行业新建冷库约1.5—1.8万元/吨</div></div>
+  </div>
+ </div>
+ <div class="anim" style="--d:7;margin-top:30px;display:flex;gap:48px;align-items:flex-end">
+   <p style="flex:1;font-size:19px;color:var(--gray);line-height:1.6">全国 344.76 万吨，湖北 143.73 万吨（41.66%）<br>全国加工量 93.96 万吨，湖北占 67.90%——加工能力集中在产区。</p>
+   <p style="flex:1.2;font-family:'Noto Serif CJK SC',serif;font-size:25px;line-height:1.55">产区密度足够支撑8,000吨库容——这是项目成立的第一性前提。</p>
+ </div>
+ <div class="foot">数据来源：《中国小龙虾产业发展报告（2025）》，2024年产量口径；区域指项目300公里半径内7个主产县。</div><div class="pageno">03 / 18</div>
+</section>
+
+<!-- 04 THE PROBLEM -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">THE PROBLEM</div>
+ <h2 class="anim" style="--d:1">三个断点把利润留在塘口，冷链把它搬回来</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:48px;margin-top:46px">
+  <div style="flex:1.5;display:flex;flex-direction:column;gap:26px">
+   <div class="card anim" style="--d:3"><h3><span style="color:var(--gold)">01　</span>季节断点</h3><p>4—6月集中上市，产地价一天一个价，虾农被动出货；10月到次年2月，加工厂和餐饮却要货没有货。</p></div>
+   <div class="card anim" style="--d:4"><h3><span style="color:var(--gold)">02　</span>品质断点</h3><p>活虾离水4小时开始掉规格，传统“加冰+泡沫箱”只能撑12小时，跨省损耗普遍在8%—12%。</p></div>
+   <div class="card anim" style="--d:5"><h3><span style="color:var(--gold)">03　</span>信用断点</h3><p>存货占款重、货权不清晰，银行不敢放贷；一车虾压在路上，就是几十万元现金压在路上。</p></div>
+   <p class="anim" style="--d:6;font-family:'Noto Serif CJK SC',serif;font-size:25px;line-height:1.55">单建一座冷库解决不了问题；四个环节连起来，才有服务费、价差和资金效率。</p>
+  </div>
+  <div class="anim" style="--d:5;flex:1">
+   <div class="photo" style="height:520px"><img src="assets/pond-buying.jpg" alt=""></div>
+   <p class="cap">塘口收虾：定价权在买方，虾农没有议价空间</p>
+   <div class="notebox" style="margin-top:28px">这三个断点，恰好对应三条收入：<br><strong>预冷速冻费 · 冷藏错峰价差 · 仓单与代采服务</strong></div>
+  </div>
+ </div>
+ <div class="pageno">04 / 18</div>
+</section>
+
+<!-- 05 POLICY -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">POLICY</div>
+ <h2 class="anim" style="--d:1">产地冷链是政策补短板方向，可叠加三类资金</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;flex-direction:column;gap:16px;margin-top:30px">
+  <div class="card anim" style="--d:3;padding:20px 28px"><h3 style="font-size:27px">《加快农业农村现代化“十五五”规划》</h3><p>国务院2026年印发，明确“因地制宜加强产地冷链物流设施建设，引导有条件地区整县提升冷藏保鲜设施标准化、智慧化、绿色化水平”。</p></div>
+  <div class="card anim" style="--d:4;padding:20px 28px"><h3 style="font-size:27px">《全国现代设施农业建设规划（2023—2030年）》</h3><p>到2030年累计建成500座产地冷链集配中心；项目四个节点均按集配中心标准设计，可进入省级项目库。</p></div>
+  <div class="card anim" style="--d:5;padding:20px 28px"><h3 style="font-size:27px">涉农设备更新贷款与贴息</h3><p>2026年3月起冷链设施纳入支持范围，中央财政按固定资产贷款本金1.5个百分点贴息、最长2年。</p></div>
+ </div>
+ <div class="kpis anim" style="--d:6;margin-top:28px">
+  <div class="kpi"><div class="num" style="font-size:50px"><span data-count="1000" data-dec="0">1,000</span>万元</div><div class="lab">政策配套已直接计入资金结构：中央与省级专项、设备贴息、县域产业配套</div></div>
+  <div class="kpi"><div class="num" style="font-size:50px"><span data-count="4" data-dec="0">4</span>个节点</div><div class="lab">潜江、监利、黄梅、公安均已进入县级项目库，专项申报在开工前完成</div></div>
+  <div class="kpi"><div class="num" style="font-size:50px"><span data-count="1.5" data-dec="1">1.5</span>个百分点</div><div class="lab">涉农设备更新贷款贴息，最长2年；按3,000万元设备贷款测算，合计约90万元</div></div>
+ </div>
+ <p class="anim" style="--d:7;margin-top:22px;font-size:22px">结果：股权只需覆盖58%，不必按68%稀释。　｜　政策落地进度｜枢纽用地已供地 · 四节点已入县级项目库 · 设备贴息材料已报省级</p>
+ <div class="foot">资金节奏：专项与配套按季度拨付，建设期由自有资金先行垫付，不形成停工风险。政策原文见《加快农业农村现代化“十五五”规划》与农业农村部计划财务司2026年3月文件。</div><div class="pageno">05 / 18</div>
+</section>
+
+<!-- 06 BUSINESS BASE -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">BUSINESS BASE</div>
+ <h2 class="anim" style="--d:1">三块现金流已经跑通，冷库投产第一天就有货</h2><div class="goldline anim" style="--d:2"></div>
+ <div class="anim" style="--d:3;margin-top:40px"><table>
+  <tr><th>业务板块</th><th>2026E 营收</th><th>毛利率</th><th>对冷链项目的作用</th></tr>
+  <tr><td>养殖基地 5,400亩</td><td>3,000万</td><td>—</td><td>淡季填充库容，平抑原料价格</td></tr>
+  <tr><td>精深加工</td><td>8,300万</td><td>约12%</td><td>速冻线产能的稳定出口</td></tr>
+  <tr><td>大宗贸易</td><td>8,000万</td><td>约5%</td><td>库容预定与干线往返货源</td></tr>
+  <tr><td>平台与服务</td><td>2,200万</td><td>50%以上</td><td>订单入口、仓单与数据资产</td></tr>
+  <tr class="hl"><td>合计</td><td>18,500万</td><td>10.5%</td><td>2026年净利1,000万元</td></tr>
+ </table></div>
+ <div style="display:flex;gap:32px;margin-top:38px">
+  <div class="anim" style="--d:4;flex:1"><div class="photo" style="height:270px"><img src="assets/base-fields.jpg" alt=""></div><p class="cap">5,400亩稻虾共作基地（咸宁、永修）</p></div>
+  <div class="anim" style="--d:5;flex:1"><div class="photo" style="height:270px"><img src="assets/freeze-line.jpg" alt=""></div><p class="cap">液氮速冻线：30分钟中心温度-18℃</p></div>
+  <div class="anim" style="--d:6;flex:1"><div class="photo" style="height:270px"><img src="assets/platform-service.jpg" alt=""></div><p class="cap">平台与服务：区域渠道与节庆流量</p></div>
+ </div>
+ <div class="foot">口径：聚虾网平台＋集团水产供应链业务整合口径；2026年为预测数。</div><div class="pageno">06 / 18</div>
+</section>
+
+<!-- 07 CUSTOMERS & NODES -->
+<section class="slide" style="padding-top:56px">
+ <div class="kicker anim" style="--d:0">CUSTOMERS &amp; NODES</div>
+ <h2 class="anim" style="--d:1">客户、节点、渠道都在手上，不是从零找客户</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:48px;margin-top:24px">
+  <div style="flex:1.25">
+   <h3 class="anim" style="--d:3;font-family:'Noto Serif CJK SC',serif;font-size:29px;margin-bottom:12px">订单侧：已锁定的货流</h3>
+   <div style="display:flex;flex-direction:column;gap:10px">
+    <div class="card anim" style="--d:3;padding:13px 24px"><h3 style="font-size:23px">省农发供应链 · 四地城投</h3><p style="font-size:19px">潜江农发、监利城发、大冶顺发、咸宁经发，对应8,000万元/年贸易货流与代采需求。</p></div>
+    <div class="card anim" style="--d:4;padding:13px 24px"><h3 style="font-size:23px">山东银座 · 北京南城香</h3><p style="font-size:20px">销地商超与连锁餐饮，回程配载率可提到70%，直接摊薄干线成本。</p></div>
+    <div class="card anim" style="--d:5;padding:13px 24px"><h3 style="font-size:23px">顺祥食品 · 新宏业 · 康宏 · 晓飞歌</h3><p style="font-size:20px">本地加工龙头，速冻产能的现实出口，已谈联合储存。</p></div>
+    <div class="card anim" style="--d:6;padding:13px 24px"><h3 style="font-size:23px">1,000户养殖主体（规划）</h3><p style="font-size:20px">以“保底收购+代养”锁定产地货源，覆盖6→12个县。</p></div>
+   </div>
+  </div>
+  <div style="flex:1">
+   <h3 class="anim" style="--d:3;font-family:'Noto Serif CJK SC',serif;font-size:29px;margin-bottom:12px">节点侧：已承接的运营权</h3>
+   <div style="display:flex;flex-direction:column;gap:10px">
+    <div class="card anim" style="--d:4;padding:13px 24px"><h3 style="font-size:23px">潜江枢纽</h3><p style="font-size:20px">自有土地新建<br><span style="color:var(--gold);font-weight:700">2027 Q3 投运</span></p></div>
+    <div class="card anim" style="--d:5;padding:13px 24px"><h3 style="font-size:23px">监利朱河</h3><p style="font-size:20px">园区数字化运营已承接<br><span style="color:var(--gold);font-weight:700">2027 Q4 投运</span></p></div>
+    <div class="card anim" style="--d:6;padding:13px 24px"><h3 style="font-size:23px">黄梅小池</h3><p style="font-size:20px">裕丰市场改造已承接<br><span style="color:var(--gold);font-weight:700">2028 Q1 投运</span></p></div>
+    <div class="card anim" style="--d:7;padding:13px 24px"><h3 style="font-size:23px">公安</h3><p style="font-size:20px">华中数字供应链中心平台<br><span style="color:var(--gold);font-weight:700">2028 Q1 投运</span></p></div>
+   </div>
+  </div>
+ </div>
+ <div class="notebox anim" style="--d:8;margin-top:18px;padding:18px 28px"><strong>待办事项：库容预定协议尚未签署。</strong>　2027年二季度前完成65%库容预定，是本轮资金到位后的第一项考核指标。</div>
+ <div class="pageno">07 / 18</div>
+</section>
+
+<!-- 08 NETWORK -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">NETWORK</div>
+ <h2 class="anim" style="--d:1">一枢纽三节点一张网：8,000吨库容，18个月建成</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:44px;margin-top:42px">
+  <div style="flex:1.35;display:flex;flex-direction:column;gap:20px">
+   <div class="card anim" style="--d:3" ><h3>潜江冷链枢纽</h3><p>冷藏4,200吨 · 速冻110吨/日<br>预冷分拣2,000㎡ · 检测中心<br><strong style="color:var(--gold)">3,400万元 · 2027Q3</strong></p></div>
+   <div style="display:flex;gap:20px">
+    <div class="card anim" style="--d:4;flex:1;padding:26px 28px"><h3 style="font-size:26px">监利 · 朱河</h3><p style="font-size:19px">冷藏1,400吨 · 速冻20吨/日<br><strong style="color:var(--gold)">800万元 · 2027Q4</strong></p></div>
+    <div class="card anim" style="--d:5;flex:1;padding:26px 28px"><h3 style="font-size:26px">黄梅 · 小池</h3><p style="font-size:19px">冷藏1,300吨（裕丰市场改造）<br><strong style="color:var(--gold)">700万元 · 2028Q1</strong></p></div>
+    <div class="card anim" style="--d:6;flex:1;padding:26px 28px"><h3 style="font-size:26px">公安</h3><p style="font-size:19px">冷藏1,100吨（数字供应链中心）<br><strong style="color:var(--gold)">600万元 · 2028Q1</strong></p></div>
+   </div>
+   <div class="notebox anim" style="--d:7">一张网｜温控物联网 · 电子仓单 · 全链路溯源 · 四节点统一调度</div>
+   <p class="anim" style="--d:8;font-family:'Noto Serif CJK SC',serif;font-size:25px">枢纽建能力，节点建覆盖，平台建调度</p>
+  </div>
+  <div class="anim" style="--d:5;flex:1">
+   <div class="photo" style="height:430px"><img src="assets/trucks.jpg" alt=""></div>
+   <p class="cap">6条干线、24台冷藏车，往返配载</p>
+   <div class="kpis" style="margin-top:30px;gap:24px">
+    <div class="kpi"><div class="num" style="font-size:44px"><span data-count="8000" data-dec="0">8,000</span>吨</div><div class="lab" style="font-size:19px">总库容</div></div>
+    <div class="kpi"><div class="num" style="font-size:44px"><span data-count="170" data-dec="0">170</span>吨/日</div><div class="lab" style="font-size:19px">速冻能力</div></div>
+    <div class="kpi"><div class="num" style="font-size:44px"><span data-count="4.2" data-dec="1">4.2</span>万吨</div><div class="lab" style="font-size:19px">达产吞吐/年</div></div>
+   </div>
+  </div>
+ </div>
+ <div class="foot">库容按各节点冷藏+暂养有效容积合计；达产吞吐含小龙虾3.1万吨、其他水产预制菜0.7万吨、果蔬0.4万吨。</div><div class="pageno">08 / 18</div>
+</section>
+
+<!-- 09 HUB CAPABILITY -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">HUB CAPABILITY</div>
+ <h2 class="anim" style="--d:1">枢纽决定品质上限：45分钟预冷、30分钟速冻</h2><div class="goldline anim" style="--d:2"></div>
+ <div class="kpis anim" style="--d:3;margin-top:46px">
+  <div class="kpi"><div class="num" style="font-size:54px"><span data-count="120" data-dec="0">120</span>吨/日</div><div class="lab"><strong style="color:var(--ink)">预冷分拣能力</strong><br>2,000㎡车间，45分钟内降到4℃</div></div>
+  <div class="kpi"><div class="num" style="font-size:54px"><span data-count="110" data-dec="0">110</span>吨/日</div><div class="lab"><strong style="color:var(--ink)">速冻能力</strong><br>液氮+氨机制冷，30分钟中心-18℃</div></div>
+  <div class="kpi"><div class="num" style="font-size:54px"><span data-count="4200" data-dec="0">4,200</span>吨</div><div class="lab"><strong style="color:var(--ink)">冷藏库容</strong><br>分区温控，支持错峰6,000吨</div></div>
+  <div class="kpi"><div class="num" style="font-size:54px"><span data-count="120" data-dec="0">120</span>吨</div><div class="lab"><strong style="color:var(--ink)">活虾暂养</strong><br>分级暂养，跨省运输损耗≤3%</div></div>
+ </div>
+ <div style="display:flex;gap:32px;margin-top:44px">
+  <div class="anim" style="--d:4;flex:1"><div class="photo" style="height:330px"><img src="assets/cold-store.jpg" alt=""></div><p class="cap">产地冷库内部：分区货架＋温控留证（同类项目实景）</p></div>
+  <div class="anim" style="--d:5;flex:1"><div class="photo" style="height:330px"><img src="assets/sorting-workshop.jpg" alt=""></div><p class="cap">分拣与速冻车间：单线日处理能力可扩至150吨</p></div>
+ </div>
+ <p class="anim" style="--d:6;margin-top:30px;font-size:23px">三个产地节点改造合计2,100万元，6个月投运；同等库容投资约为新建的六成。</p>
+ <div class="pageno">09 / 18</div>
+</section>
+
+<!-- 10 INVESTMENT -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">INVESTMENT</div>
+ <h2 class="anim" style="--d:1">8,600万元投资，股权资金只覆盖58%</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:52px;margin-top:40px">
+  <div class="anim" style="--d:3;flex:1.15"><table>
+   <tr><th>投资项目</th><th>金额（万元）</th><th>占比</th></tr>
+   <tr><td>潜江冷链枢纽</td><td>3,400</td><td>39.5%</td></tr>
+   <tr><td>三个产地节点改造</td><td>2,100</td><td>24.4%</td></tr>
+   <tr><td>冷链运输装备</td><td>600</td><td>7.0%</td></tr>
+   <tr><td>数字冷链平台</td><td>500</td><td>5.8%</td></tr>
+   <tr><td>铺底流动资金</td><td>1,700</td><td>19.8%</td></tr>
+   <tr><td>预备费及建设期费用</td><td>300</td><td>3.5%</td></tr>
+   <tr class="hl"><td>合计</td><td>8,600</td><td>100%</td></tr>
+  </table></div>
+  <div style="flex:1">
+   <h3 class="anim" style="--d:4;font-family:'Noto Serif CJK SC',serif;font-size:28px;margin-bottom:22px">资金来源（万元）</h3>
+   <svg class="anim" style="--d:4" viewBox="0 0 760 250" width="100%">
+    <g font-size="22" fill="#14273D">
+     <text x="0" y="42">股权融资</text><rect class="barX" style="--d:0" x="150" y="16" width="500" height="40" fill="#0B1F3A"/><text x="662" y="44" font-weight="700">5,000</text><text x="662" y="72" font-size="19" fill="#6B7686">58.1%</text>
+     <text x="0" y="122">企业自有</text><rect class="barX" style="--d:1" x="150" y="96" width="260" height="40" fill="#7A8CA3"/><text x="422" y="124" font-weight="700">2,600</text><text x="422" y="152" font-size="19" fill="#6B7686">30.2%</text>
+     <text x="0" y="202">政策配套</text><rect class="barX" style="--d:2" x="150" y="176" width="100" height="40" fill="#C6A15B"/><text x="262" y="204" font-weight="700">1,000</text><text x="262" y="232" font-size="19" fill="#6B7686">11.6%</text>
+    </g>
+   </svg>
+   <p class="anim" style="--d:5;font-size:20px;line-height:1.65;color:#33465E">自有资金按节点回款分年投入2,600万元；政策资金未按期到位时，以自有资金+设备贷款补位，不占用股权资金。</p>
+   <div class="notebox anim" style="--d:6;margin-top:24px;font-size:20px">分年投入：2026Q4—2027年 5,300万元，2028年 3,300万元<br>设备端可申请1.5个百分点贴息，3,000万元贷款两年约90万元<br>流动资金1,700万元按错峰6,000吨×2,800元/吨铺底</div>
+  </div>
+ </div>
+ <div class="foot">投资估算按2026年三季度价格水平，未含土地出让金（潜江枢纽用地已取得）。</div><div class="pageno">10 / 18</div>
+</section>
+
+<!-- 11 REVENUE MODEL -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">REVENUE MODEL</div>
+ <h2 class="anim" style="--d:1">四层收入叠加：服务费保底，错峰价差做弹性</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:48px;margin-top:38px">
+  <div style="flex:1.05;display:flex;flex-direction:column;gap:17px">
+   <div class="card anim" style="--d:3;padding:22px 28px"><h3 style="font-size:24px">第一层 · 冷链服务费　<span style="color:var(--gold)">6,600万元（2029）</span></h3><p style="font-size:19px">预冷520 + 冷藏360 + 分拣240 + 运输451，单吨1,571元，毛利率36.0%。</p></div>
+   <div class="card anim" style="--d:4;padding:22px 28px"><h3 style="font-size:24px">第二层 · 错峰购销　<span style="color:var(--gold)">毛利1,902万元</span></h3><p style="font-size:19px">6,000吨、价差3,170元/吨，用库容赚时间差，是本项目最大的利润弹性。</p></div>
+   <div class="card anim" style="--d:5;padding:22px 28px"><h3 style="font-size:24px">第三层 · 集采代采　<span style="color:var(--gold)">毛利400万元</span></h3><p style="font-size:19px">1.2亿元代采额、3.3%服务费，用仓单和货权换银行授信。</p></div>
+   <div class="card anim" style="--d:6;padding:22px 28px"><h3 style="font-size:24px">第四层 · 平台与数据　<span style="color:var(--gold)">计入平台收入</span></h3><p style="font-size:19px">电子仓单、溯源、调度服务费；2029年平台收入占公司营收14.3%。</p></div>
+   <div class="anim" style="--d:7;background:var(--navy);color:var(--cream);padding:22px 28px"><span style="font-family:'Noto Serif CJK SC',serif;font-size:42px;color:var(--gold)"><span data-count="565" data-dec="0">565</span>元</span>　<span style="font-size:19px">单吨毛利｜单吨收入1,571元，成本1,006元</span></div>
+  </div>
+  <div style="flex:1">
+   <h3 class="anim" style="--d:4;font-family:'Noto Serif CJK SC',serif;font-size:26px;margin-bottom:16px">单吨模型（元/吨）</h3>
+   <svg class="anim" style="--d:4" viewBox="0 0 820 300" width="100%">
+    <text x="0" y="30" font-size="20" fill="#6B7686">收入构成 1,571</text>
+    <g><rect class="barX" style="--d:0" x="0" y="44" width="271" height="46" fill="#0B1F3A"/><rect class="barX" style="--d:1" x="271" y="44" width="188" height="46" fill="#33506E"/><rect class="barX" style="--d:2" x="459" y="44" width="125" height="46" fill="#7A8CA3"/><rect class="barX" style="--d:3" x="584" y="44" width="235" height="46" fill="#C6A15B"/></g>
+    <g font-size="17" fill="#14273D"><text x="0" y="116">预冷速冻 520</text><text x="200" y="116">冷藏 360</text><text x="380" y="116">分拣 240</text><text x="540" y="116">运输 451</text><text x="730" y="116" font-weight="700">＝1,571</text></g>
+    <text x="0" y="160" font-size="20" fill="#6B7686">成本构成 1,006</text>
+    <g><rect class="barX" style="--d:0" x="0" y="174" width="179" height="46" fill="#0B1F3A"/><rect class="barX" style="--d:1" x="179" y="174" width="171" height="46" fill="#33506E"/><rect class="barX" style="--d:2" x="350" y="174" width="263" height="46" fill="#7A8CA3"/><rect class="barX" style="--d:3" x="613" y="174" width="206" height="46" fill="#A9B4C4"/></g>
+    <g font-size="17" fill="#14273D"><text x="0" y="246">能源制冷 220</text><text x="190" y="246">人工 210</text><text x="360" y="246">折旧耗材损耗 323</text><text x="610" y="246">管理租金 253</text><text x="740" y="272" font-weight="700">＝1,006</text></g>
+    <text x="0" y="296" font-size="20" fill="#6B7686">毛利</text><rect class="barX" style="--d:4" x="70" y="272" width="295" height="24" fill="#C6A15B"/><text x="378" y="292" font-size="20" font-weight="700" fill="#C6A15B">565 元/吨</text>
+   </svg>
+   <div class="anim" style="--d:6;margin-top:10px"><div class="photo" style="height:215px"><img src="assets/products.jpg" alt=""></div>
+   <p style="font-size:19px;line-height:1.6;margin-top:12px"><strong>产品矩阵（共用同一套库容）</strong>　活虾、冻虾、虾尾、调味虾、虾稻米五条产品线，共用同一套库容与干线，摊薄单吨成本。</p></div>
+  </div>
+ </div>
+ <div class="foot">单吨模型为达产年（2029）稳态口径，含折旧与耗材；冷链服务收入6,600万元对应4.2万吨吞吐。</div><div class="pageno">11 / 18</div>
+</section>
+
+<!-- 12 OFF-SEASON SPREAD -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">OFF-SEASON SPREAD</div>
+ <h2 class="anim" style="--d:1">6,000吨错峰量，贡献1,900万元毛利</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:52px;margin-top:44px">
+  <div class="anim" style="--d:3;flex:1.3">
+   <svg viewBox="0 0 900 520" width="100%">
+    <text x="0" y="26" font-size="21" fill="#6B7686">价差敏感性：单吨净价差（元/吨） → 净利（万元）</text>
+    <g font-size="23" fill="#14273D">
+     <text x="0" y="106">2,200</text><rect class="barX" style="--d:0" x="120" y="76" width="544" height="48" fill="#7A8CA3"/><text x="678" y="108" font-weight="700">1,700万</text>
+     <text x="0" y="216">2,700</text><rect class="barX" style="--d:1" x="120" y="186" width="618" height="48" fill="#7A8CA3"/><text x="752" y="218" font-weight="700">1,930万</text>
+     <text x="0" y="326">3,170</text><rect class="barX" style="--d:2" x="120" y="296" width="685" height="48" fill="#C6A15B"/><text x="819" y="282" font-size="20" fill="#C6A15B" font-weight="700">基准</text><text x="819" y="328" font-weight="700">2,140万</text>
+     <text x="0" y="436">3,700</text><rect class="barX" style="--d:3" x="120" y="406" width="762" height="48" fill="#0B1F3A"/><text x="760" y="438" font-weight="700" fill="#F7F5F0">2,380万</text>
+    </g>
+   </svg>
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:24px">
+   <div class="card anim" style="--d:4"><h3 style="font-size:27px">为什么敢做错峰</h3><p style="font-size:20px">· 4—6月产地价最低，10月—次年2月缺货；价差常年2,000—4,000元/吨。<br>· 冻品有刚性需求托底：餐饮、预制菜厂全年要货，价格下限清晰。<br>· 库容是自有资产，错峰量上限6,000吨，不超过总库容的75%，留出周转空间。</p></div>
+   <div class="notebox anim" style="--d:5;font-size:20px"><strong>压力测试：价差降至2,200元/吨</strong><br>净利仍有1,700万元，IRR约12%，仍高于资金成本；真正会击穿模型的是“旺季无货入库”，对应的是库容预定率而非价格。</div>
+   <p class="anim" style="--d:6;font-family:'Noto Serif CJK SC',serif;font-size:24px;line-height:1.55">错峰量只占库容75%：价格下行时先保服务费，再谈价差。</p>
+  </div>
+ </div>
+ <div class="foot">价差敏感性按6,000吨错峰量、其余参数不变测算；基准价差3,170元/吨来自2023—2025年潜江—武汉—上海三地月度均价。</div><div class="pageno">12 / 18</div>
+</section>
+
+<!-- 13 FINANCING -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">FINANCING</div>
+ <h2 class="anim" style="--d:1">5,000万元换25%：投前1.5亿元，退出留足倍数</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:52px;margin-top:40px">
+  <div class="anim" style="--d:3;flex:1"><table>
+   <tr><th>融资要素</th><th>方案</th></tr>
+   <tr><td>融资金额</td><td>5,000万元（一次到位）</td></tr>
+   <tr><td>投前估值</td><td>15,000万元</td></tr>
+   <tr><td>投后估值</td><td>20,000万元</td></tr>
+   <tr><td>释放股权</td><td>25%（本轮投资人）</td></tr>
+   <tr><td>对应估值</td><td>2027E净利11.5倍（投前）</td></tr>
+   <tr><td>资金用途</td><td>枢纽3,400万、节点1,500万、车与平台1,000万</td></tr>
+  </table></div>
+  <div style="flex:1.1">
+   <h3 class="anim" style="--d:4;font-family:'Noto Serif CJK SC',serif;font-size:28px;margin-bottom:20px">投后股权结构</h3>
+   <svg class="anim" style="--d:4" viewBox="0 0 800 300" width="100%">
+    <g font-size="22" fill="#14273D">
+     <text x="0" y="40">创始团队</text><rect class="barX" style="--d:0" x="170" y="14" width="540" height="38" fill="#0B1F3A"/><text x="722" y="42" font-weight="700">45%</text>
+     <text x="0" y="112">本轮投资人</text><rect class="barX" style="--d:1" x="170" y="86" width="300" height="38" fill="#C6A15B"/><text x="482" y="114" font-weight="700">25%</text>
+     <text x="0" y="184">员工持股</text><rect class="barX" style="--d:2" x="170" y="158" width="90" height="38" fill="#7A8CA3"/><text x="272" y="186" font-weight="700">7.5%</text>
+     <text x="0" y="256">产业投资人</text><rect class="barX" style="--d:3" x="170" y="230" width="45" height="38" fill="#33506E"/><text x="227" y="258" font-weight="700">3.75%</text>
+    </g>
+   </svg>
+   <div class="card anim" style="--d:5;padding:24px 30px"><h3 style="font-size:24px">估值交叉验证</h3><p style="font-size:19px">· 2029E净利5.9倍、2030E净利4.5倍（投后）<br>· 8,600万元资产重置成本托底<br>· 区域同类冷链资产交易约8—10倍EV/EBITDA</p></div>
+   <p class="anim" style="--d:6;margin-top:20px;font-size:20px;line-height:1.6">本轮不设对赌；仅设回购兜底条款（2029年净利低于3,000万元，或2030年底未实现退出时触发）。</p>
+  </div>
+ </div>
+ <div class="foot">股权结构为投后口径，期权池25%在本轮中释放，创始团队由60%稀释至45%。</div><div class="pageno">13 / 18</div>
+</section>
+
+<!-- 14 FINANCIALS -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">FINANCIALS</div>
+ <h2 class="anim" style="--d:1">五年营收增至5.5亿元，净利增至4,400万元</h2><div class="goldline anim" style="--d:2"></div>
+ <div class="anim" style="--d:3;margin-top:20px;width:84%;margin-left:auto;margin-right:auto">
+  <svg viewBox="0 0 1500 560" width="100%">
+   <text x="0" y="28" font-size="21" fill="#6B7686">2026—2030年（万元）　■ 税后净利（深蓝）　■ 冷链服务收入（金）</text>
+   <line x1="90" y1="480" x2="1460" y2="480" stroke="#D8D2C4" stroke-width="2"/>
+   <!-- scale: 8600 -> 400px, y base 480, factor .0465 -->
+   <g font-size="22" fill="#14273D" text-anchor="middle">
+    <rect class="barY" style="--d:0" x="150" y="433" width="86" height="47" fill="#0B1F3A"/><rect class="barY" style="--d:1" x="246" y="447" width="86" height="33" fill="#C6A15B"/>
+    <text x="193" y="425" font-weight="700">1,000</text><text x="289" y="439" font-weight="700">700</text><text x="241" y="518">2026</text>
+    <rect class="barY" style="--d:1" x="420" y="420" width="86" height="60" fill="#0B1F3A"/><rect class="barY" style="--d:2" x="516" y="373" width="86" height="107" fill="#C6A15B"/>
+    <text x="463" y="412" font-weight="700">1,300</text><text x="559" y="365" font-weight="700">2,300</text><text x="511" y="518">2027</text>
+    <rect class="barY" style="--d:2" x="690" y="368" width="86" height="112" fill="#0B1F3A"/><rect class="barY" style="--d:3" x="786" y="266" width="86" height="214" fill="#C6A15B"/>
+    <text x="733" y="360" font-weight="700">2,400</text><text x="829" y="258" font-weight="700">4,600</text><text x="781" y="518">2028</text>
+    <rect class="barY" style="--d:3" x="960" y="322" width="86" height="158" fill="#0B1F3A"/><rect class="barY" style="--d:4" x="1056" y="173" width="86" height="307" fill="#C6A15B"/>
+    <text x="1003" y="314" font-weight="700">3,400</text><text x="1099" y="165" font-weight="700">6,600</text><text x="1051" y="518">2029</text>
+    <rect class="barY" style="--d:4" x="1230" y="275" width="86" height="205" fill="#0B1F3A"/><rect class="barY" style="--d:5" x="1326" y="80" width="86" height="400" fill="#C6A15B"/>
+    <text x="1273" y="267" font-weight="700">4,400</text><text x="1369" y="72" font-weight="700">8,600</text><text x="1321" y="518">2030</text>
+   </g>
+  </svg>
+ </div>
+ <p class="anim" style="--d:4;font-size:20px;color:var(--gray)">税后净利：1,000 → 1,300 → 2,400 → 3,400 → 4,400 万元　｜　冷链服务收入：700 → 2,300 → 4,600 → 6,600 → 8,600 万元</p>
+ <div class="kpis anim" style="--d:5;margin-top:22px">
+  <div class="kpi"><div class="num" style="font-size:48px"><span data-count="31.3" data-dec="1">31.3</span>%</div><div class="lab" style="font-size:19px">2026—2030营收复合增速</div></div>
+  <div class="kpi"><div class="num" style="font-size:48px"><span data-count="44.8" data-dec="1">44.8</span>%</div><div class="lab" style="font-size:19px">净利复合增速</div></div>
+  <div class="kpi"><div class="num" style="font-size:48px"><span data-count="8.0" data-dec="1">8.0</span>%</div><div class="lab" style="font-size:19px">2030年净利率</div></div>
+  <div class="kpi"><div class="num" style="font-size:48px"><span data-count="15.6" data-dec="1">15.6</span>%</div><div class="lab" style="font-size:19px">2030年冷链收入占比</div></div>
+ </div>
+ <div class="foot">合并口径含现有四块业务；冷链板块单独测算见附录，2029年项目净利2,140万元、经营净现金2,760万元。</div><div class="pageno">14 / 18</div>
+</section>
+
+<!-- 15 EXIT & RETURNS -->
+<section class="slide dark">
+ <div class="kicker anim" style="--d:0">EXIT &amp; RETURNS</div>
+ <h2 class="anim" style="--d:1">2030年退出：2.4—3.5倍，年化26%—38%</h2><div class="goldline anim" style="--d:2"></div>
+ <div style="display:flex;gap:44px;margin-top:38px">
+  <div style="flex:1.5">
+   <h3 class="anim" style="--d:3;font-size:23px;margin-bottom:16px;color:#E8E2D2">退出回报测算（2030年，按净利4,400万元）</h3>
+   <div class="anim" style="--d:3"><table style="color:var(--cream);font-size:20px">
+    <tr><th>退出PE</th><th>股权价值</th><th>累计分红</th><th>投资人合计</th><th>回报倍数</th><th>年化IRR</th></tr>
+    <tr><td>10倍</td><td>11,000万</td><td>1,150万</td><td>12,150万</td><td>2.43倍</td><td>26%</td></tr>
+    <tr class="hl" style="color:var(--ink)"><td>12倍（基准）</td><td>13,200万</td><td>1,150万</td><td>14,350万</td><td>2.87倍</td><td>31%</td></tr>
+    <tr><td>15倍</td><td>16,500万</td><td>1,150万</td><td>17,650万</td><td>3.53倍</td><td>38%</td></tr>
+   </table></div>
+   <h3 class="anim" style="--d:5;font-size:23px;margin:28px 0 16px;color:#E8E2D2">单因素敏感性（达产年）</h3>
+   <div class="anim" style="--d:5"><table style="color:var(--cream);font-size:20px">
+    <tr><th>变量</th><th>净利</th><th>IRR</th></tr>
+    <tr><td>吞吐 −20%</td><td>1,630万</td><td>11.4%</td></tr>
+    <tr><td>吞吐 +10%</td><td>2,400万</td><td>19.6%</td></tr>
+    <tr><td>价差 −30%</td><td>1,710万</td><td>12.4%</td></tr>
+   </table></div>
+  </div>
+  <div style="flex:1">
+   <div class="card anim" style="--d:4"><h3 style="font-size:26px">四条退出通道，先谈产业并购，再谈上市</h3><p style="font-size:19px">① 2029—2030年产业并购：省农发、上市水产企业、冷链集团，按8—10倍EBITDA；② 2029年启动北交所/主板辅导；③ 老股转让，按8—10倍PE；④ 回购兜底，实控人年化8%单利。</p><p style="font-size:19px;margin-top:14px">分红安排：达产后每年可分配利润的40%现金分红，投资人2028—2030年累计可得分红1,150万元。</p></div>
+   <p class="anim" style="--d:6;margin-top:28px;font-family:'Noto Serif CJK SC',serif;font-size:25px;line-height:1.6">结论：即使吞吐下滑20%，IRR仍有11.4%、高于8%的资金成本线；模型的下限是安全的。</p>
+  </div>
+ </div>
+ <div class="foot">回报测算：投资5,000万元取得25%股权，按2030年净利4,400万元、10—15倍PE；IRR按2027年初投入、2030年末退出。</div><div class="pageno">15 / 18</div>
+</section>
+
+<!-- 16 ROADMAP -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">ROADMAP</div>
+ <h2 class="anim" style="--d:1">18个月建成，36个月达产</h2><div class="goldline anim" style="--d:2"></div>
+ <p class="anim" style="--d:3;margin-top:22px;font-size:23px;color:var(--gray)">建设与达产节奏：先建枢纽，再铺节点，最后上平台</p>
+ <div class="anim" style="--d:4;margin-top:90px;position:relative">
+  <div style="position:absolute;left:20px;right:20px;top:11px;height:4px;background:var(--gold)"></div>
+  <div style="display:flex;gap:18px">
+   <div style="flex:1;position:relative;padding-top:48px"><div style="position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--gold);border:5px solid var(--cream);box-shadow:0 0 0 2px var(--gold)"></div><div style="font-family:'Noto Serif CJK SC',serif;font-size:25px;color:#14273D">2026 Q4</div><p style="font-size:18px;color:var(--gray);line-height:1.55;margin-top:8px">立项、选址、设备招标</p></div>
+   <div style="flex:1;position:relative;padding-top:48px"><div style="position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--gold);border:5px solid var(--cream);box-shadow:0 0 0 2px var(--gold)"></div><div style="font-family:'Noto Serif CJK SC',serif;font-size:25px;color:#14273D">2027 Q1</div><p style="font-size:18px;color:var(--gray);line-height:1.55;margin-top:8px">枢纽开工，首批设备进场</p></div>
+   <div style="flex:1;position:relative;padding-top:48px"><div style="position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--gold);border:5px solid var(--cream);box-shadow:0 0 0 2px var(--gold)"></div><div style="font-family:'Noto Serif CJK SC',serif;font-size:25px;color:#14273D">2027 Q3</div><p style="font-size:18px;color:var(--gray);line-height:1.55;margin-top:8px">枢纽投运（首批库9个月）</p></div>
+   <div style="flex:1;position:relative;padding-top:48px"><div style="position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--gold);border:5px solid var(--cream);box-shadow:0 0 0 2px var(--gold)"></div><div style="font-family:'Noto Serif CJK SC',serif;font-size:25px;color:#14273D">2027 Q4</div><p style="font-size:18px;color:var(--gray);line-height:1.55;margin-top:8px">监利朱河节点投运</p></div>
+   <div style="flex:1;position:relative;padding-top:48px"><div style="position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--gold);border:5px solid var(--cream);box-shadow:0 0 0 2px var(--gold)"></div><div style="font-family:'Noto Serif CJK SC',serif;font-size:25px;color:#14273D">2028 Q1</div><p style="font-size:18px;color:var(--gray);line-height:1.55;margin-top:8px">黄梅、公安节点投运</p></div>
+   <div style="flex:1;position:relative;padding-top:48px"><div style="position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--gold);border:5px solid var(--cream);box-shadow:0 0 0 2px var(--gold)"></div><div style="font-family:'Noto Serif CJK SC',serif;font-size:25px;color:#14273D">2028 Q2</div><p style="font-size:18px;color:var(--gray);line-height:1.55;margin-top:8px">全网达产80%，平台上线</p></div>
+  </div>
+ </div>
+ <div class="kpis anim" style="--d:6;margin-top:110px">
+  <div class="kpi"><div class="num"><span data-count="9" data-dec="0">9</span>个月</div><div class="lab">首库投运，开始产生服务费收入</div></div>
+  <div class="kpi"><div class="num"><span data-count="18" data-dec="0">18</span>个月</div><div class="lab">四节点全部投运</div></div>
+  <div class="kpi"><div class="num"><span data-count="36" data-dec="0">36</span>个月</div><div class="lab">库容利用率62%，达产年</div></div>
+ </div>
+ <p class="anim" style="--d:7;margin-top:48px;font-size:19px;color:var(--gray)">节点滞后超过3个月，改用租赁库替代；超过6个月，调整投运顺序（先监利，后公安）。</p>
+ <div class="pageno">16 / 18</div>
+</section>
+
+<!-- 17 RISK -->
+<section class="slide">
+ <div class="kicker anim" style="--d:0">RISK</div>
+ <h2 class="anim" style="--d:1">六类风险都设了观察信号与止损阈值</h2><div class="goldline anim" style="--d:2"></div>
+ <div class="anim" style="--d:3;margin-top:38px"><table style="font-size:19px">
+  <tr><th>风险</th><th>观察信号</th><th>对冲动作</th><th>止损阈值</th></tr>
+  <tr><td><strong>旺季价格塌陷</strong></td><td>4—6月产地价同比跌超25%</td><td>错峰比例提至70%、锁价预售</td><td>连续两年入库&lt;3,000吨，暂停第四节点</td></tr>
+  <tr><td><strong>淡季空置</strong></td><td>10—2月库容利用率&lt;35%</td><td>跨品类货源、商超中央仓</td><td>连续两年&lt;35%，转租赁</td></tr>
+  <tr><td><strong>损耗与食安</strong></td><td>单月损耗&gt;5%</td><td>温控留证、驻点品控</td><td>触发即停线整改</td></tr>
+  <tr><td><strong>资金占用</strong></td><td>存货周转&gt;75天</td><td>错峰上限6,000吨、仓单质押</td><td>&gt;90天强制去库存</td></tr>
+  <tr><td><strong>建设延期</strong></td><td>节点滞后&gt;3个月</td><td>租赁库替代、分期投运</td><td>&gt;6个月调整投运顺序</td></tr>
+  <tr><td><strong>客户集中</strong></td><td>前五大客户占比&gt;55%</td><td>2028年降至45%，新增10家</td><td>&gt;60%启动专项整改</td></tr>
+ </table></div>
+ <p class="anim" style="--d:5;margin-top:40px;font-family:'Noto Serif CJK SC',serif;font-size:26px;line-height:1.6">风险不是不出现，而是出现时我们知道什么时候收手——这是把项目做成“可管理”的前提。</p>
+ <div class="pageno">17 / 18</div>
+</section>
+
+<!-- 18 CLOSING -->
+<section class="slide dark">
+ <div class="kicker anim" style="--d:0">CLOSING</div>
+ <div style="display:flex;gap:56px;margin-top:36px">
+  <div style="flex:1.35">
+   <h2 class="anim" style="--d:1;font-size:56px;line-height:1.4">产区不缺产量，<br>缺的是把产量变成标准品的环节。</h2>
+   <div class="goldline anim" style="--d:2"></div>
+   <p class="anim" style="--d:3;margin-top:36px;font-size:24px;line-height:1.8;color:#E8E2D2">8,600万元，把预冷、速冻、冷藏、运输四段能力建在四个主产县；5,000万元，换取这家公司25%的股权。</p>
+   <p class="anim" style="--d:4;margin-top:20px;font-size:24px;line-height:1.8;color:#E8E2D2">三年后，这里会有8,000吨库容、170吨/日的速冻能力，和一条覆盖12个县的冷链网络。</p>
+   <div class="anim" style="--d:5;margin-top:44px;border:3px solid var(--gold);padding:28px 34px;max-width:760px">
+     <div style="font-family:'Noto Serif CJK SC',serif;font-size:31px;color:var(--gold)">本轮融资：5,000万元 / 25%股权</div>
+     <div style="font-size:20px;color:#C4CBD6;margin-top:10px;line-height:1.6">资金到位后30天内启动枢纽设备招标，9个月出第一批库容。</div>
+   </div>
+   <div class="anim" style="--d:6;margin-top:44px;font-size:22px;line-height:1.7">李红卫　创始人 / 董事长<br><span style="color:#C4CBD6">19841627777　｜　湖北省潜江市兴业路1号</span></div>
+  </div>
+  <div class="anim" style="--d:4;flex:1">
+   <div class="photo" style="height:600px"><img src="assets/team.jpg" alt=""></div>
+   <p class="cap">运营团队工作场景（公司资料）</p>
+   <p style="margin-top:26px;font-size:19px;color:#A9B4C4">2026年11月　·　湖北 潜江</p>
+  </div>
+ </div>
+ <div class="pageno">18 / 18</div>
+</section>
+
+</div></div>
+<div id="hotL" class="hot"></div><div id="hotR" class="hot"></div>
+<div id="dots"></div><div id="progress"></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const params=new URLSearchParams(location.search);
+const still=params.get('still')==='1';
+if(still)document.documentElement.classList.add('still');
+let cur=0;
+const dots=document.getElementById('dots');
+slides.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','第'+(i+1)+'页');b.onclick=e=>{e.stopPropagation();go(i)};dots.appendChild(b)});
+function fmt(v,dec){return v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})}
+function count(el){
+ const target=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||'0');
+ if(still){el.textContent=fmt(target,dec);return}
+ const t0=performance.now(),dur=1200;
+ (function tick(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=fmt(target*e,dec);if(p<1)requestAnimationFrame(tick)})(t0);
+}
+function go(n){
+ cur=Math.max(0,Math.min(slides.length-1,n));
+ slides.forEach((s,i)=>s.classList.toggle('active',i===cur));
+ [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===cur));
+ document.getElementById('progress').style.width=((cur+1)/slides.length*100)+'%';
+ history.replaceState(null,'','#'+(cur+1)+(still?'?still=1':''));
+ slides[cur].querySelectorAll('[data-count]').forEach(count);
+}
+document.addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();go(cur+1)}
+ else if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
+});
+document.getElementById('hotR').onclick=()=>go(cur+1);
+document.getElementById('hotL').onclick=()=>go(cur-1);
+let tx=null;
+addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>48)go(cur+(dx<0?1:-1));tx=null},{passive:true});
+function fit(){
+ const s=Math.min(innerWidth/1920,innerHeight/1080);
+ document.getElementById('stage').style.transform='translate(-50%,-50%) scale('+s+')';
+}
+addEventListener('resize',fit);fit();
+const h=parseInt((location.hash||'').replace('#',''),10);
+go(Number.isFinite(h)&&h>=1&&h<=18?h-1:0);
+</script>
+</body></html>
